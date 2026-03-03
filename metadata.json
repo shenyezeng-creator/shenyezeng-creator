@@ -1,0 +1,5 @@
+{
+  "name": "产品场景生成器",
+  "description": "Upload product images and descriptions to automatically generate marketing copy and 30 diverse scene variations using AI.",
+  "requestFramePermissions": []
+}
